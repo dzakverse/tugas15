@@ -11,6 +11,6 @@ RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o server main.go
 FROM alpine:3.19
 WORKDIR /app
 COPY --from=builder /app/server /app/server
-ENV PORT=8080
-EXPOSE 8080
+ENV PORT=80
+EXPOSE 80
 CMD ["/app/server"]

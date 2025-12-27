@@ -29,7 +29,7 @@ func main() {
 	http.HandleFunc("/hello", handlerHello)
 	http.HandleFunc("/healthz", handlerHealth)
 
-	addr := ":" + getEnv("PORT", "8080")
+	addr := ":" + getEnv("PORT", "80")
 	log.Printf("server started at %s", addr)
 
 	// Tunable timeouts for reliability
