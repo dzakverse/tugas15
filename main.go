@@ -35,14 +35,13 @@ func handlerHello(w http.ResponseWriter, r *http.Request) {
     </head>
     <body>
         <h1>Hello World!</h1>
-        <h2>Proyek Komputasi Awan</h2>
-        <p>Kelompok: Arcus Quintus</p>
+        <h2>KOMPUTASI AWAN DAN TERDISTRIBUSI - Working with Clouds</h2>
+        <p>Kelompok: 8</p>
         <h3>Anggota:</h3>
         <ul>
-            <li>Dzaki Resa</li>
-            <li>Anggota 2</li>
-            <li>Anggota 3</li>
-            <li>Anggota 4</li>
+            <li>Dzaki Resalianto</li>
+            <li>Andhika Haqqa Syahrony</li>
+            <li>Fadhel Setiawan</li>
         </ul>
         <div class="footer">&copy; 2025 Telkom University</div>
     </body>
