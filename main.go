@@ -13,8 +13,41 @@ func handlerIndex(w http.ResponseWriter, r *http.Request) {
 }
 
 func handlerHello(w http.ResponseWriter, r *http.Request) {
-	w.Header().Set("Content-Type", "text/plain; charset=utf-8")
-	_, _ = w.Write([]byte("Hello world!"))
+	w.Header().Set("Content-Type", "text/html; charset=utf-8")
+	_, _ = w.Write([]byte(`
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Proyek Komputasi Awan</title>
+        <style>
+            body {
+                background-color: #121212;
+                color: #ffffff;
+                font-family: Arial, sans-serif;
+                text-align: center;
+                padding-top: 50px;
+            }
+            h1 { color: #00ffcc; }
+            ul { list-style: none; padding: 0; }
+            li { margin: 5px 0; }
+            .footer { margin-top: 40px; font-size: 0.9em; color: #aaaaaa; }
+        </style>
+    </head>
+    <body>
+        <h1>Hello World!</h1>
+        <h2>Proyek Komputasi Awan</h2>
+        <p>Kelompok: Arcus Quintus</p>
+        <h3>Anggota:</h3>
+        <ul>
+            <li>Dzaki Resa</li>
+            <li>Anggota 2</li>
+            <li>Anggota 3</li>
+            <li>Anggota 4</li>
+        </ul>
+        <div class="footer">&copy; 2025 Telkom University</div>
+    </body>
+    </html>
+    `))
 }
 
 // Liveness/health check
